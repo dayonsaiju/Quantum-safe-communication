@@ -1,0 +1,29 @@
+{
+  "name": "kem",
+  "version": "1.0.0",
+  "description": "Complete Crystalis Kyber Implementation with Security Enhancements",
+  "main": "dist/0494702D-2324-4FA6-9867-C6303D8480F5-export.js",
+  "types": "dist/0494702D-2324-4FA6-9867-C6303D8480F5-export.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "kyber",
+    "post-quantum",
+    "cryptography",
+    "aes-256-gcm",
+    "authentication",
+    "security"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "crystals-kyber-js": "^2.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}
