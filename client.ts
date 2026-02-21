@@ -363,18 +363,23 @@ class PQCClient {
             break;
           case '2':
             await this.encapsulate();
+            promptUser();
             break;
           case '3':
             await this.decapsulate();
+            promptUser();
             break;
           case '4':
             this.showSharedSecrets();
+            promptUser();
             break;
           case '5':
             this.verifySecret();
+            promptUser();
             break;
           case '6':
             this.clearSharedSecrets();
+            promptUser();
             break;
           case '7':
             this.clearAllKeys();
