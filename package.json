@@ -1,29 +1,17 @@
 {
-  "name": "kem",
+  "name": "pqc-terminals",
   "version": "1.0.0",
-  "description": "Complete Crystalis Kyber Implementation with Security Enhancements",
-  "main": "dist/0494702D-2324-4FA6-9867-C6303D8480F5-export.js",
-  "types": "dist/0494702D-2324-4FA6-9867-C6303D8480F5-export.d.ts",
+  "description": "Two-terminal PQC communication setup",
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "npx ts-node client.ts",
+    "client": "npx ts-node client.ts"
   },
-  "keywords": [
-    "kyber",
-    "post-quantum",
-    "cryptography",
-    "aes-256-gcm",
-    "authentication",
-    "security"
-  ],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "crystals-kyber-js": "^2.5.0"
   },
   "devDependencies": {
     "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }
 }

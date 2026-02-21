@@ -1,0 +1,18 @@
+{
+  "testuser": {
+    "passwordHash": "2155dcbd1ddd7ae52cbcf9253d51fbc72a833611ab08a90970d985c714f8a11a9bc0408b08820b887407683ab0e7def8e98d6734188e70938f03f2ee33f9ee3c",
+    "salt": "90223d677d49e970a324f9a860dbaf2e"
+  },
+  "alice": {
+    "passwordHash": "1271eb8bf077a72ab9cb16d8448471c999b6dd9adbea22ab99d03b6f609fd8ab4427c6a9798f196cebb72d8a7075e6005204624b2a38ed405c7cc8b56378e11f",
+    "salt": "65ff8954dd4d8d32fdf6dc6eab24fc11"
+  },
+  "dayon": {
+    "passwordHash": "df95e07762392a9d321f7bc6c29e8cb0974cea4c11239674e37f6378f0589af0a30d3d77cb3a3aa886562e9d1606128adb4700f821a3f4f8224338e5f3d8f37f",
+    "salt": "3ad5e30472c2dc6a2b8743ba005225a2"
+  },
+  "shion": {
+    "passwordHash": "9155c27bf94243370ef6eecda0a9fcd9b1e805698cb8eb3b4f71b55cc62455d6e98ef244157f3840d3da4113c04c6f64c65ab4c0d8b0c840d4ca005db93b8221",
+    "salt": "2fa9b9ce75bd0d48e9d7c00a123451a4"
+  }
+}
