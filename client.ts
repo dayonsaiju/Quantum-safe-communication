@@ -16,7 +16,7 @@ import * as readline from 'readline';
 import * as crypto from 'crypto';
 import * as fs from 'fs';
 import * as path from 'path';
-import { createTerminalUser } from './kyber-shared';
+import { createTerminalUser } from './kyber-terminal';
 
 // Performance configuration
 const CONFIG = {

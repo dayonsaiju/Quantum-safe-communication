@@ -1,7 +1,7 @@
 {
   "name": "pqc-terminals",
   "version": "1.0.0",
-  "description": "Two-terminal PQC communication setup",
+  "description": "Optimized PQC communication terminal with modular architecture",
   "scripts": {
     "start": "npx ts-node client.ts",
     "client": "npx ts-node client.ts"
