@@ -197,9 +197,7 @@ class InputValidator {
     if (username.trim().length > 20) {
       return { valid: false, message: 'Username must be less than 20 characters' };
     }
-    if (!/^[a-zA-Z0-9_-]+$/.test(username.trim())) {
-      return { valid: false, message: 'Username can only contain letters, numbers, underscores, and hyphens' };
-    }
+    // Simplified validation - allow most characters for now
     return { valid: true, message: 'Valid username' };
   }
 
